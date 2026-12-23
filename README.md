@@ -1,7 +1,6 @@
-# Begrippenlijst Minor Circulaire Economie
+# Begrippenlijst Minor CE
 
-Statische website: begrippen, verhaal met voice-over, verbanden en toets.
+Website (GitHub Pages) met de begrippenlijst, het verhaal, de flitskaarten, de verbanden en de toets.
 
-Zet de bestanden in een GitHub-repository en zet daarna bij Settings > Pages de branch `main` en de map `/ (root)` aan. De site staat daarna op `https://<gebruikersnaam>.github.io/<repository>/`.
-
-Bestanden: `index.html` (de site), `support.js` (de weergave), `voice.mp4` (voice-over met achtergrondmuziek).
+Zet alle bestanden in de root van je repo en kies in GitHub: Settings > Pages > Deploy from a branch > main > / (root).
+Geluid werkt pas nadat je op een knop klikt (browserregel).
